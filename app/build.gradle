@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.titanrussia.launcher'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'ru.titanrussia.launcher'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
